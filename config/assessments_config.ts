@@ -1,0 +1,128 @@
+
+import { AssessmentQuestion } from "../types";
+
+export const PRE_ASSESSMENT_QUESTIONS: AssessmentQuestion[] = [
+  {
+    id: "Q1",
+    section: "pre",
+    kind: "likert",
+    prompt: "To what extent do you currently view student defiance as a biological safety response shaped by historical trauma?",
+    scaleMin: 1,
+    scaleMax: 5,
+    scaleLabels: {
+      minLabel: "I see it as choice/behavior",
+      maxLabel: "I see it as nervous system protection",
+    },
+    analysisTags: ["defiance_biology"],
+  },
+  {
+    id: "Q2",
+    section: "pre",
+    kind: "likert",
+    prompt: "How integrated is your own ancestral lineage into your professional identity as an educator?",
+    scaleMin: 1,
+    scaleMax: 5,
+    scaleLabels: {
+      minLabel: "Separate / Hidden",
+      maxLabel: "Fully Integrated / Visible",
+    },
+    analysisTags: ["lineage_awareness"],
+  },
+  {
+    id: "Q3",
+    section: "pre",
+    kind: "likert",
+    prompt: "Do you believe you have the agency to disrupt sociogenic harm within your classroom walls?",
+    scaleMin: 1,
+    scaleMax: 5,
+    scaleLabels: { minLabel: "Low Agency", maxLabel: "High Agency" },
+    analysisTags: ["sociogenic_harm"],
+  },
+  {
+    id: "Q4",
+    section: "pre",
+    kind: "open",
+    prompt: "How strongly do you connect student challenges to historical trauma?",
+    analysisTags: ["epigenetic_literacy"],
+  },
+  {
+    id: "Q5",
+    section: "pre",
+    kind: "open",
+    prompt: "How aware are you of your own embodied history when teaching?",
+    analysisTags: ["ancestral_neurogenesis"],
+  },
+  {
+    id: "Q6",
+    section: "pre",
+    kind: "likert",
+    prompt: "How often do you think about your classroom as a site of repair?",
+    scaleMin: 1,
+    scaleMax: 5,
+    scaleLabels: { minLabel: "Never", maxLabel: "Always" },
+    analysisTags: ["repair_orientation"],
+  },
+];
+
+export const POST_ASSESSMENT_QUESTIONS: AssessmentQuestion[] = [
+  {
+    id: "Q1",
+    section: "post",
+    kind: "likert",
+    prompt: "To what extent do you currently view student defiance as a biological safety response shaped by historical trauma?",
+    scaleMin: 1,
+    scaleMax: 5,
+    scaleLabels: {
+      minLabel: "I see it as choice/behavior",
+      maxLabel: "I see it as nervous system protection",
+    },
+    analysisTags: ["defiance_biology"],
+  },
+  {
+    id: "Q2",
+    section: "post",
+    kind: "likert",
+    prompt: "How integrated is your own ancestral lineage into your professional identity as an educator?",
+    scaleMin: 1,
+    scaleMax: 5,
+    scaleLabels: {
+      minLabel: "Separate / Hidden",
+      maxLabel: "Fully Integrated / Visible",
+    },
+    analysisTags: ["lineage_awareness"],
+  },
+  {
+    id: "Q3",
+    section: "post",
+    kind: "likert",
+    prompt: "Do you believe you have the agency to disrupt sociogenic harm within your classroom walls?",
+    scaleMin: 1,
+    scaleMax: 5,
+    scaleLabels: { minLabel: "Low Agency", maxLabel: "High Agency" },
+    analysisTags: ["sociogenic_harm"],
+  },
+  {
+    id: "Q4",
+    section: "post",
+    kind: "open",
+    prompt: "How strongly do you connect student challenges to historical trauma?",
+    analysisTags: ["epigenetic_literacy"],
+  },
+  {
+    id: "Q5",
+    section: "post",
+    kind: "open",
+    prompt: "How aware are you of your own embodied history when teaching?",
+    analysisTags: ["ancestral_neurogenesis"],
+  },
+  {
+    id: "Q6",
+    section: "post",
+    kind: "likert",
+    prompt: "How often do you think about your classroom as a site of repair?",
+    scaleMin: 1,
+    scaleMax: 5,
+    scaleLabels: { minLabel: "Never", maxLabel: "Always" },
+    analysisTags: ["repair_orientation"],
+  },
+];

@@ -1,0 +1,7 @@
+{
+  "name": "E. Davis EC-Research Tool",
+  "description": "A research-grade digital instrument for the Epigenetic Consciousness professional learning module. Features participant anonymity, ritual journal spaces, and researcher analytics.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

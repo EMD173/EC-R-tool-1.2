@@ -1,0 +1,5 @@
+
+export const ACCESS_CONFIG = {
+  DEMO_CODE: "DEMO-EC",
+  RESEARCHER_CODE: "EMD173"
+};
